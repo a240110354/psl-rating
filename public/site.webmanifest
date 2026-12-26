@@ -1,0 +1,16 @@
+{
+  "name": "Psl Rating",
+  "short_name": "Psl Rating",
+  "description": "Free PSL rating in your browser: upload one photo and get a 0–8 score, tier and dimension measurements, all computed on your device. No sign-up.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f2f6f5",
+  "theme_color": "#f2f6f5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

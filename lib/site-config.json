@@ -1,0 +1,1034 @@
+{
+  "title": "Psl Rating – Free PSL Rating From One Photo",
+  "description": "Free PSL rating in your browser: upload one photo and get a 0–8 score, tier and dimension measurements, all computed on your device. No sign-up.",
+  "brandName": "Psl Rating",
+  "domain": "psl-rating.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Psl Rating – Free PSL Test, Score Your Face From One Photo",
+    "description": "Psl Rating scores your face from one photo on the 0–8 PSL scale, with a tier name and per-dimension sub-scores. One free report a day, and no sign-up to start.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "PSL Rating",
+    "role": "tool",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "1e29d7bc38068387d4f0bbc2b35e1ef9a2205242bcdad790a879208537cf4be8",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:ea464b5258f739e63d745a77828b9b5be05caed63438ff8fff3b912677d0be27",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Pricing – Free PSL Score, Full Report $4.99 | Psl Rating",
+    "description": "Rate your face free: 1 PSL score a day without signing in. Full Report $4.99 or 5 Reports $9.99, one-time, never expire. No subscription.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "e9ac46bb45f9d38b3311511be5ff121b9c193a95f976841137f28af3b9b36b29",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:101d83ac1c9366efd6b01c94b096559da1994c51eaa9b969bd927e19d91f7095",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Psl Rating",
+    "description": "Write to Psl Rating about a score that looks wrong, a billing question, or a privacy request. One person reads every message.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "a37bbc7eec023c86445b22d4ab322b182d85cd41cfd50cf67bdc8583393eb335",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:14facab65d46637c2ab60f591d75b60b7d3918b7cef7612cc457a04ca09f87ac",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy – Psl Rating",
+    "description": "What Psl Rating does with your photo: every report sends your input to our server for analysis, and this page says what is kept and what is not.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "530e79cbaf325028995e039d59306c6f469c28881b5e75697d10db7833c15bab",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:bc056d1c3d0e9ca1a2b80304ba9d202ac4aea037069aa1e410354899b4e20731",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Service – Psl Rating",
+    "description": "The terms for using Psl Rating: what the tool gives, what you may upload, and that scores are for entertainment and self-reference only.",
+    "index": true,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "470a4e4b3d54883cbbfb80b0ccffccb127edd08d7f626cba9f9010fe879a9e53",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:2762ee30efdb96941775153e68ebc03fbe55938a1eb3272128492d61feef87e3",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Policy – Psl Rating",
+    "description": "The cookies Psl Rating uses: keeping you signed in and remembering your allowance. No advertising cookies.",
+    "index": true,
+    "canonical": "/cookies/",
+    "navLabel": "Cookie Policy – Psl Rating",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "4478f63b225a0a0da27c85d8629ffae8a7bf6c47d2b80ea8cdf93c0a763ef213",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:f2c440852aba281daa2b3b3ca7dbf546f7afb6007aee82bc33aefe5c2a5e390d",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Refund Policy – Psl Rating",
+    "description": "One-time purchases on Psl Rating never expire and nothing renews. If a report fails to deliver or you were charged twice, we refund you.",
+    "index": true,
+    "canonical": "/refund/",
+    "navLabel": "Refund Policy – Psl Rating",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "aad97d190587a1e286abd59e37e0f02ab9f96a282536076e5e9f2084007f0913",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:72a1790729d53b9640a039f5144b53f9c67d39a1b2e317624179ef73aa5156a4",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  }
+],
+  "nav": [
+  {
+    "label": "PSL Rating",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#f2f6f5",
+  "surface": "#ffffff",
+  "text": "#16302e",
+  "accent": "#0c5e57",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "One bounded measure-sheet frame per job: the tool, the plan",
+  "navigationModel": "One header row: bracket mark and wordmark left; PSL Rating,",
+  "heroComposition": "One compact h1 line reading as the tool's name; the tool fra",
+  "radiusFamily": "12px on frames and cards, 8px on controls; an inner corner e",
+  "buttonGeometry": "Flat filled rectangles 48px tall, 8px radius; accent fill on",
+  "surfaceTreatment": "White fills one tone above the porcelain ground; no shadows",
+  "backgroundTexture": "None: flat cold porcelain; the only drawn texture is the rep",
+  "dataDisplay": "Everything measured is a ruler bar or a ticked table row on",
+  "iconLanguage": "1.75px ink-line marks from the measurement world: corner bra",
+  "sectionSequence": [
+    "tool-first-screen",
+    "how-it-works",
+    "what-the-score-measures",
+    "scale-overview",
+    "get-started",
+    "faq",
+    "closing-back-to-the-tool"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "The report fills: figures and ruler bars enter with a short",
+    "Press answers at once: the primary fill deepens one step on",
+    "No looping animation anywhere"
+  ],
+  "typeScale": 1.4,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 72,
+  "maxWidth": 1120,
+  "colors": {
+    "background": "#f2f6f5",
+    "surface": "#ffffff",
+    "text": "#16302e",
+    "accent": "#0c5e57",
+    "secondary": "#9a6b16",
+    "gradient": {
+      "angle": 180,
+      "from": "#d6e4e2",
+      "to": "#adc8c6"
+    },
+    "font": "'Hanken Grotesk', system-ui, sans-serif",
+    "headingFont": "'Hanken Grotesk', system-ui, sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "One compact title line only — no badge row, no second paragr",
+    "faq": "Questions open to answers, one style site-wide, 44px click t",
+    "notReadyPrimary": "Same shape and hue family, fill fades to #a9c6c2 with dark t",
+    "primaryButton": "Filled ink-teal #0c5e57, white 600 label, 48px tall, 8px rad",
+    "secondaryButton": "No fill, underlined text link in ink-teal, 44px hit area; ho",
+    "uploadArea": "White lining, 2px dashed #9dbbb6 edge, 12px radius, a 'Choos",
+    "tool": "One bounded measure-sheet frame: left the drop zone, right t",
+    "slider": "6px #c7d6d3 track, 22px ink-teal round thumb, accent-color i",
+    "textInput": "White fill, 1px #9dbbb6 edge, 8px radius, 44px tall; hover e",
+    "select": "Same family as the text input, appearance:none with a drawn"
+  },
+  "aestheticDirection": "measure sheet — cold porcelain paper, ink-teal annotations,",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.1,
+      "section": 1.2
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1.1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.8,
+      "distance": 1,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "One photo. One number, 0 to 8.",
+    "lede": "Rate a face from a single photo on the PSL 0–8 scale, with measurements you can check."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "variant": "one compact title line reading as the tool's name; nothing a"
+      },
+      {
+        "type": "tool",
+        "variant": "measure-sheet frame: left column the photo drop zone, right",
+        "capability": "psl-face-rating",
+        "motion": "report figures and bars enter with a short opacity+translate"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "prose",
+                "source": "how-it-works",
+                "emphasis": "lead"
+              },
+              {
+                "type": "steps",
+                "variant": "three numbered steps at text size, plain numerals",
+                "source": "how-it-works"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 5,
+            "sticky": true,
+            "children": [
+              {
+                "type": "dataGrid",
+                "variant": "tier table set like the report's ruler: rows ticked on one l",
+                "source": "scale-overview",
+                "mobilePresentation": "cards"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "prose",
+                "source": "what-the-score-measures",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "media",
+                "variant": "figure set to the column's width with a one-line caption",
+                "source": "how-it-works"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "prose",
+        "variant": "short closing block: heading, one line, one action in the to",
+        "source": "get-started"
+      },
+      {
+        "type": "faq",
+        "variant": "questions open to answers, one style site-wide",
+        "source": "faq"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact line: 'Pricing – Free PSL Score, Full Report $4."
+        },
+        {
+          "type": "cards",
+          "variant": "three one-time plans side by side: Free quieter with outline",
+          "source": "plans",
+          "emphasis": "lead"
+        },
+        {
+          "type": "table",
+          "variant": "one differences-only comparison table, mobile as labelled ro",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq",
+          "variant": "billing questions, collapsed",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact line: 'Contact Psl Rating'"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-to-write",
+                  "emphasis": "normal"
+                },
+                {
+                  "type": "prose",
+                  "source": "what-we-cannot-help-with",
+                  "emphasis": "quiet"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact line: 'Privacy Policy'"
+        },
+        {
+          "type": "prose",
+          "source": "photos"
+        },
+        {
+          "type": "prose",
+          "source": "accounts-payments"
+        },
+        {
+          "type": "prose",
+          "source": "changes"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact line: 'Terms of Service'"
+        },
+        {
+          "type": "prose",
+          "source": "the-service"
+        },
+        {
+          "type": "prose",
+          "source": "acceptable-use"
+        },
+        {
+          "type": "prose",
+          "source": "purchases"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact line: 'Cookie Policy'"
+        },
+        {
+          "type": "prose",
+          "source": "cookies-used"
+        },
+        {
+          "type": "prose",
+          "source": "no-ads"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact line: 'Refund Policy'"
+        },
+        {
+          "type": "prose",
+          "source": "when-we-refund"
+        },
+        {
+          "type": "prose",
+          "source": "what-is-not-refundable"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact title line reading as the tool's name; nothing a"
+        },
+        {
+          "type": "tool",
+          "variant": "measure-sheet frame: left column the photo drop zone, right",
+          "capability": "psl-face-rating",
+          "motion": "report figures and bars enter with a short opacity+translate"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "how-it-works",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "steps",
+                  "variant": "three numbered steps at text size, plain numerals",
+                  "source": "how-it-works"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "dataGrid",
+                  "variant": "tier table set like the report's ruler: rows ticked on one l",
+                  "source": "scale-overview",
+                  "mobilePresentation": "cards"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-the-score-measures",
+                  "emphasis": "normal"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "media",
+                  "variant": "figure set to the column's width with a one-line caption",
+                  "source": "how-it-works"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "variant": "short closing block: heading, one line, one action in the to",
+          "source": "get-started"
+        },
+        {
+          "type": "faq",
+          "variant": "questions open to answers, one style site-wide",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "psl-face-rating",
+    "title": "PSL Rating",
+    "jtbd": "Rate a face photo the visitor supplies: detect the face in the visitor's browser, map its landmarks, measure symmetry, facial thirds, eye area, jaw and midface proportions, and return a PSL score on the 0–8 scale with a tier name and per-di",
+    "inputs": [
+      {
+        "id": "photo",
+        "kind": "file",
+        "label": "Choose photo",
+        "required": true
+      }
+    ],
+    "output": {
+      "label": "PSL report",
+      "description": "JSON report: score (number, 0–8), tier (string from the published chart), subScores (object with symmetry, facialThirds, eyeArea, jawline, midface), and measurements behind each sub-score."
+    },
+    "acceptance": [
+      {
+        "id": "valid-frontal",
+        "given": {},
+        "expect": [
+          {
+            "kind": "valid-json"
+          },
+          {
+            "kind": "json-has-fields",
+            "fields": [
+              "score",
+              "tier",
+              "subScores"
+            ]
+          },
+          {
+            "kind": "non-empty"
+          }
+        ],
+        "files": {
+          "photo": {
+            "name": "portrait.png",
+            "mimeType": "image/png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+          }
+        }
+      },
+      {
+        "id": "no-face",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "no face"
+          },
+          {
+            "kind": "not-contains",
+            "value": "score"
+          }
+        ],
+        "files": {
+          "photo": {
+            "name": "portrait.png",
+            "mimeType": "image/png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+          }
+        }
+      },
+      {
+        "id": "rejects-non-image",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "JPG, PNG or WebP"
+          }
+        ],
+        "files": {
+          "photo": {
+            "name": "sample.txt",
+            "mimeType": "text/plain",
+            "base64": "c2FtcGxlIHRleHQ="
+          }
+        }
+      }
+    ],
+    "execution": "server",
+    "privacy": "upload-ephemeral",
+    "privacyNote": "Page copy states it the way the frozen privacy section states it: every report sends the input to the site's server; no page claims the work stays on the device."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Rate a face photo the visitor supplies: detect the face in the visitor's browser, map its landmarks, measure symmetry, facial thirds, eye area, jaw and midface proportions, and return a PSL score on the 0–8 scale with a tier name and per-dimension sub-scores, keeping the photo on the device."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","live_payment_keys"],"reviewPricing":true},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "d47894a023403ce88ed8493192aa7da7584337168c0fd8e0165700f87c067b68",
+  "assetPlan": [
+  {
+    "path": "/images/entities/psl-tier-true-adam.svg",
+    "subject": "7.75 – 8",
+    "purpose": "",
+    "alt": "7.75 – 8",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "psl-tier-true-adam",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/psl-tier-chad.svg",
+    "subject": "6.5 – 7.75",
+    "purpose": "",
+    "alt": "6.5 – 7.75",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "psl-tier-chad",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/psl-tier-chadlite.svg",
+    "subject": "6 – 6.5",
+    "purpose": "",
+    "alt": "6 – 6.5",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "psl-tier-chadlite",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/psl-tier-htn.svg",
+    "subject": "5 – 6",
+    "purpose": "",
+    "alt": "5 – 6",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "psl-tier-htn",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/psl-tier-mtn.svg",
+    "subject": "3.5 – 5",
+    "purpose": "",
+    "alt": "3.5 – 5",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "psl-tier-mtn",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/psl-tier-ltn.svg",
+    "subject": "2 – 3.5",
+    "purpose": "",
+    "alt": "2 – 3.5",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "psl-tier-ltn",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/psl-tier-very-low.svg",
+    "subject": "0 – 2",
+    "purpose": "",
+    "alt": "0 – 2",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "psl-tier-very-low",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/price.svg",
+    "subject": "Price",
+    "purpose": "",
+    "alt": "Price",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Price",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/reports-included.svg",
+    "subject": "Reports included",
+    "purpose": "",
+    "alt": "Reports included",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Reports included",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/never-expire.svg",
+    "subject": "Never expire",
+    "purpose": "",
+    "alt": "Never expire",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Never expire",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/written-full-report-breakdown.svg",
+    "subject": "Written Full Report breakdown",
+    "purpose": "",
+    "alt": "Written Full Report breakdown",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Written Full Report breakdown",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{\n  --background:#f2f6f5;\n  --surface:#ffffff;\n  --surface-alt:#e8efee;\n  --text:#16302e;\n  --text-quiet:#41615d;\n  --accent:#0c5e57;\n  --accent-strong:#094a44;\n  --on-accent:#ffffff;\n  --highlight:#9a6b16;\n  --line:#c7d6d3;\n  --radius:12px;\n  --radius-control:8px;\n}\nhtml{background:var(--background);color:var(--text);font-family:'Hanken Grotesk',system-ui,sans-serif;}\nh1,h2,h3{font-family:'Hanken Grotesk',system-ui,sans-serif;font-weight:700;letter-spacing:-0.01em;}\na{color:var(--accent);}\n.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:var(--radius-control);}\n.ss-primary:hover{background:var(--accent-strong);}\n.ss-primary:active{background:#073a35;}\n.ss-primary[aria-disabled='true']{background:#a9c6c2;color:#2b4a46;cursor:not-allowed;}\n.ss-secondary{color:var(--accent);text-decoration:underline;}\n.ss-drop{background:var(--surface);border:2px dashed #9dbbb6;border-radius:var(--radius);}\n.ss-drop:hover,.ss-drop.is-dragover{border-color:var(--accent);background:#f6faf9;}\n.ss-tool{background:var(--surface);border-radius:var(--radius);}\n.ss-field input,.ss-field textarea,.ss-field select{border:1px solid #9dbbb6;border-radius:var(--radius-control);background:var(--surface);}\n.ss-field input:hover,.ss-field textarea:hover{border-color:var(--accent);}\n.ss-field input:focus-visible,.ss-field textarea:focus-visible,.ss-primary:focus-visible,.ss-secondary:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}\n:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}\n.ruler-bar{height:10px;background:var(--surface-alt);border-radius:5px;}\n.ruler-bar>span{display:block;height:100%;background:var(--accent);border-radius:5px;}\n.score-stamp{color:var(--highlight);font-weight:700;}\n@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important;}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "psl-face-rating"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "PSL Rating",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Service",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refund Policy",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "Psl Rating is an independent site run by its owner. Scores are for entertainment and self-reference only, are not a medical or professional assessment, and the site is meant for visitors 18 and over."
+}

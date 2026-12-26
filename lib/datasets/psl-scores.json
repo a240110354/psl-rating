@@ -1,0 +1,485 @@
+{
+ "collection": "psl-scores",
+ "observedAt": "2026-12-26T12:35:54.470Z",
+ "recordCount": 52,
+ "records": [
+  {
+   "name": "Very Low Range",
+   "fields": {
+    "score-range": "0 – 2",
+    "community-name": "Sub3 / Sub3",
+    "percentile-estimate": "bottom 3%",
+    "tier-count-position": "lowest of seven tiers"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Below Average",
+   "fields": {
+    "score-range": "2 – 3.5",
+    "community-name": "LTN / LTB",
+    "percentile-estimate": "about 3–25%"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Average",
+   "fields": {
+    "score-range": "3.5 – 5",
+    "community-name": "MTN / MTB",
+    "percentile-estimate": "about 25–70%",
+    "note": "most people fall between 3.5 and 5"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Above Average",
+   "fields": {
+    "score-range": "5 – 6",
+    "community-name": "HTN / HTB",
+    "percentile-estimate": "about 70–93%"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Very Attractive",
+   "fields": {
+    "score-range": "6 – 6.5",
+    "community-name": "Chadlite / Stacylite",
+    "percentile-estimate": "about 93–97%",
+    "note": "every tier above 6 covers only a few percent"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Exceptional",
+   "fields": {
+    "score-range": "6.5 – 7.75",
+    "community-name": "Chad / Stacy",
+    "percentile-estimate": "about 97–99.9%"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Near-Ideal",
+   "fields": {
+    "score-range": "7.75 – 8",
+    "community-name": "True Adam / True Eve",
+    "percentile-estimate": "top 0.1%",
+    "note": "highest band of the seven tiers"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Eye Area",
+   "fields": {
+    "score-weight": "25%",
+    "measures": "canthal tilt, eye spacing, eye openness and interpupillary distance",
+    "scored": "0 to 100 against a published ideal band"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Symmetry",
+   "fields": {
+    "score-weight": "22%",
+    "measures": "left–right balance of the eyes, cheeks, jaw and mouth, and how level the features sit",
+    "scored": "0 to 100 against a published ideal band"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Proportions",
+   "fields": {
+    "score-weight": "22%",
+    "measures": "facial thirds, face width in eye-widths, and facial width-to-height ratio",
+    "scored": "0 to 100 against a published ideal band"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Jaw & Chin",
+   "fields": {
+    "score-weight": "17%",
+    "measures": "jaw-to-cheekbone width, jaw angle and chin width",
+    "scored": "0 to 100 against a published ideal band"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Midface Harmony",
+   "fields": {
+    "score-weight": "14%",
+    "measures": "nose width, mouth-to-nose ratio and lip balance",
+    "scored": "0 to 100 against a published ideal band"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "PSL Scale Example 01",
+   "fields": {
+    "focus": "Eye spacing",
+    "geometry-points": "478",
+    "eye-spacing-ratio": "1.13 : 1",
+    "eye-spacing-definition": "Inner-eye gap / mean eye width",
+    "subject": "Female example",
+    "psl-scale-result": "5.7 / 8",
+    "psl-tier": "HTB",
+    "symmetry-score": "6.2 / 8",
+    "harmony-score": "5.9 / 8",
+    "facial-structure-score": "6.0 / 8",
+    "overall-impression": "A balanced impression, with the eyes as a focal point"
+   },
+   "sourceUrl": "https://pslscale.com/"
+  },
+  {
+   "name": "PSL Scale Example 02",
+   "fields": {
+    "focus": "Jaw proportions",
+    "geometry-points": "478",
+    "jaw-ratio": "0.79 : 1",
+    "jaw-proportions-definition": "Jaw width / cheek width",
+    "subject": "Male example",
+    "psl-scale-result": "6.2 / 8",
+    "psl-tier": "CHADLITE",
+    "symmetry-score": "6.4 / 8",
+    "harmony-score": "6.3 / 8",
+    "facial-structure-score": "6.5 / 8",
+    "overall-impression": "Defined jaw contours and balanced feature spacing"
+   },
+   "sourceUrl": "https://pslscale.com/"
+  },
+  {
+   "name": "Geometric scan (on your device)",
+   "fields": {
+    "scan-free": "✓",
+    "full-report-80-cr": "✓"
+   },
+   "sourceUrl": "https://pslscale.com/"
+  },
+  {
+   "name": "Dimension breakdown",
+   "fields": {
+    "scan-free": "Geometric context only",
+    "full-report-80-cr": "8 scores with explanations"
+   },
+   "sourceUrl": "https://pslscale.com/"
+  },
+  {
+   "name": "AI aesthetic assessment",
+   "fields": {
+    "scan-free": "—",
+    "full-report-80-cr": "✓ On the 0–8 scale"
+   },
+   "sourceUrl": "https://pslscale.com/"
+  },
+  {
+   "name": "PSL tier (CHAD, NORMIE…)",
+   "fields": {
+    "scan-free": "—",
+    "full-report-80-cr": "✓ Derived from the score"
+   },
+   "sourceUrl": "https://pslscale.com/"
+  },
+  {
+   "name": "Personalized advice",
+   "fields": {
+    "scan-free": "—",
+    "full-report-80-cr": "✓ Prioritized steps"
+   },
+   "sourceUrl": "https://pslscale.com/"
+  },
+  {
+   "name": "Share card",
+   "fields": {
+    "scan-free": "—",
+    "full-report-80-cr": "QR code & photo hiding",
+    "free": "✓",
+    "full-report-9-99": "✓ + PDF"
+   },
+   "sourceUrl": "https://pslscale.com/"
+  },
+  {
+   "name": "Price",
+   "fields": {
+    "free-geometry-rating": "Free, no account",
+    "ai-rating": "10 credits"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Where it runs",
+   "fields": {
+    "free-geometry-rating": "Entirely in your browser",
+    "ai-rating": "A vision model, after you confirm"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "What it reads",
+   "fields": {
+    "free-geometry-rating": "478 landmarks and 16 measurements",
+    "ai-rating": "The photo plus your measurements"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Photo uploaded",
+   "fields": {
+    "free-geometry-rating": "Never",
+    "ai-rating": "Once, optional private copy"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "One face in frame",
+   "fields": {
+    "limit": "Exactly one",
+    "what-happens": "Stops the test"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Face size",
+   "fields": {
+    "limit": "About 18% of frame width",
+    "what-happens": "Stops the test"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Head turn",
+   "fields": {
+    "limit": "Warn above 14°, stop above 22°",
+    "what-happens": "Warns, stops"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Camera angle",
+   "fields": {
+    "limit": "Warn above 14°, stop above 24°",
+    "what-happens": "Warns, stops"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Head tilt",
+   "fields": {
+    "limit": "Corrected up to 18°",
+    "what-happens": "Note above that"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Light and focus",
+   "fields": {
+    "limit": "Not too dark or blurry",
+    "what-happens": "Accuracy note"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "Expression",
+   "fields": {
+    "limit": "Eyes open, mouth closed",
+    "what-happens": "Accuracy note"
+   },
+   "sourceUrl": "https://mypslscale.org/"
+  },
+  {
+   "name": "1 full report",
+   "fields": {
+    "price": "$1.99",
+    "credits": "5",
+    "full-reports": "1",
+    "best-for": "Trying one report"
+   },
+   "sourceUrl": "https://pslrating.me/pricing"
+  },
+  {
+   "name": "5 full reports",
+   "fields": {
+    "price": "$4.99",
+    "credits": "25",
+    "full-reports": "5",
+    "best-for": "Rating several photos"
+   },
+   "sourceUrl": "https://pslrating.me/pricing"
+  },
+  {
+   "name": "20 full reports",
+   "fields": {
+    "price": "$9.99",
+    "credits": "100",
+    "full-reports": "20",
+    "best-for": "Tracking a change over time"
+   },
+   "sourceUrl": "https://pslrating.me/pricing"
+  },
+  {
+   "name": "Subhuman",
+   "fields": {
+    "full-name": "—",
+    "psl-1-8": "Below 1.5",
+    "typical-10-charts": "~1–3 (bottom ~1%)",
+    "women": "—"
+   },
+   "sourceUrl": "https://pslscale.net/blog/psl-rating-tiers-explained"
+  },
+  {
+   "name": "LTN (Sub5)",
+   "fields": {
+    "full-name": "Low Tier Normie",
+    "psl-1-8": "1.5 – 2.7",
+    "typical-10-charts": "~3–4.5 (low 10–25%)",
+    "women": "Low Tier Becky"
+   },
+   "sourceUrl": "https://pslscale.net/blog/psl-rating-tiers-explained"
+  },
+  {
+   "name": "MTN",
+   "fields": {
+    "full-name": "Mid Tier Normie",
+    "psl-1-8": "2.8 – 4.5",
+    "typical-10-charts": "~4.5–6 (~50% of people)",
+    "women": "Becky"
+   },
+   "sourceUrl": "https://pslscale.net/blog/psl-rating-tiers-explained"
+  },
+  {
+   "name": "HTN",
+   "fields": {
+    "full-name": "High Tier Normie",
+    "psl-1-8": "4.6 – 5.9",
+    "typical-10-charts": "~6–7 (top 15–25%)",
+    "women": "High Tier Becky",
+    "female-equivalent": "High Tier Becky",
+    "key-differences": "Noticeably pretty, stands out positively"
+   },
+   "sourceUrl": "https://pslscale.net/blog/psl-rating-tiers-explained"
+  },
+  {
+   "name": "Chadlite",
+   "fields": {
+    "full-name": "— (Chad-lite)",
+    "psl-1-8": "6.0 – 6.8",
+    "typical-10-charts": "~7–7.5 (top 2–5%)",
+    "women": "Stacylite",
+    "female-equivalent": "Stacylite",
+    "key-differences": "Very attractive, could model"
+   },
+   "sourceUrl": "https://pslscale.net/blog/psl-rating-tiers-explained"
+  },
+  {
+   "name": "Chad",
+   "fields": {
+    "full-name": "—",
+    "psl-1-8": "6.9 – 7.5",
+    "typical-10-charts": "~7.5–8.5 (top 0.1–1%)",
+    "women": "Stacy",
+    "female-equivalent": "Stacy",
+    "key-differences": "Elite beauty, extremely rare"
+   },
+   "sourceUrl": "https://pslscale.net/blog/psl-rating-tiers-explained"
+  },
+  {
+   "name": "Gigachad",
+   "fields": {
+    "full-name": "Adam (theoretical peak)",
+    "psl-1-8": "7.5+",
+    "typical-10-charts": "~8.5+ (top 0.01%)",
+    "women": "Eve"
+   },
+   "sourceUrl": "https://pslscale.net/blog/psl-rating-tiers-explained"
+  },
+  {
+   "name": "LTN-",
+   "fields": {
+    "psl-range": "1.4 – 1.8",
+    "description": "Lower Low Tier Normie"
+   },
+   "sourceUrl": "https://pslscale.net/blog/psl-rating-tiers-explained"
+  },
+  {
+   "name": "Normie",
+   "fields": {
+    "female-equivalent": "Becky",
+    "key-differences": "Average attractiveness, majority of women"
+   },
+   "sourceUrl": "https://pslscale.net/blog/psl-rating-tiers-explained"
+  },
+  {
+   "name": "Adam",
+   "fields": {
+    "female-equivalent": "Eve",
+    "key-differences": "Near-perfect, largely theoretical"
+   },
+   "sourceUrl": "https://pslscale.net/blog/psl-rating-tiers-explained"
+  },
+  {
+   "name": "PSL score + tier",
+   "fields": {
+    "free": "✓",
+    "full-report-9-99": "✓ (same score)"
+   },
+   "sourceUrl": "https://pslrating.co/"
+  },
+  {
+   "name": "4 category scores",
+   "fields": {
+    "free": "✓",
+    "full-report-9-99": "✓"
+   },
+   "sourceUrl": "https://pslrating.co/"
+  },
+  {
+   "name": "Measurements",
+   "fields": {
+    "free": "2",
+    "full-report-9-99": "All 8, with ideal ranges"
+   },
+   "sourceUrl": "https://pslrating.co/"
+  },
+  {
+   "name": "Ceiling score",
+   "fields": {
+    "free": "—",
+    "full-report-9-99": "✓"
+   },
+   "sourceUrl": "https://pslrating.co/"
+  },
+  {
+   "name": "Feature-by-feature breakdown",
+   "fields": {
+    "free": "—",
+    "full-report-9-99": "✓"
+   },
+   "sourceUrl": "https://pslrating.co/"
+  },
+  {
+   "name": "AI potential look",
+   "fields": {
+    "free": "—",
+    "full-report-9-99": "✓"
+   },
+   "sourceUrl": "https://pslrating.co/"
+  },
+  {
+   "name": "Hair, beard & glasses picks",
+   "fields": {
+    "free": "—",
+    "full-report-9-99": "✓"
+   },
+   "sourceUrl": "https://pslrating.co/"
+  },
+  {
+   "name": "30-day plan",
+   "fields": {
+    "free": "—",
+    "full-report-9-99": "✓"
+   },
+   "sourceUrl": "https://pslrating.co/"
+  }
+ ]
+}

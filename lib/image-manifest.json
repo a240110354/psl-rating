@@ -1,0 +1,18 @@
+{
+  "/images/sample-face.jpg": {
+    "width": 900,
+    "height": 1134,
+    "variants": [
+      {
+        "src": "/images/derived/sample-face.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/sample-face.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  }
+}

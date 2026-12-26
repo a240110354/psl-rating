@@ -1,0 +1,155 @@
+{
+  "title": "Pricing – Free PSL Score, Full Report $4.99 | Psl Rating",
+  "description": "Compare the free PSL score with planned report packs: $4.99 for one or $9.99 for five. Paid packs are not yet available.",
+  "h1": "Pricing – Free PSL Score, Full Report $4.99",
+  "heroText": "Score a photo for free without an account. Paid report packs are coming soon. The planned prices below are one-time charges, not subscriptions.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Three ways to use the tool, all on the same scorer on the home page. The free score gives you a PSL score and tier from one photo; the paid packs give you the written Full Report breakdown.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "1 report a day without signing in. When the day's allowance is used, sign in with Google for the Free tier's monthly allowance."
+        },
+        {
+          "title": "Full Report – $4.99 once",
+          "body": "1 report that never expires. The full written breakdown: your PSL score on the 0–8 scale, your tier, per-dimension sub-scores and what each measurement means."
+        },
+        {
+          "title": "5 Reports – $9.99 once",
+          "body": "5 reports that never expire. Five full reports for friends, a new haircut, or tracking changes over months. About half the price per report."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "One table, the differences only.",
+      "table": {
+        "caption": "Free score vs paid reports",
+        "columns": [
+          "Free",
+          "Full Report",
+          "5 Reports"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Price",
+              "$0",
+              "$4.99 once",
+              "$9.99 once"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-26"
+          },
+          {
+            "cells": [
+              "Reports included",
+              "1 a day unsigned-in, monthly allowance signed-in",
+              "1",
+              "5"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-26"
+          },
+          {
+            "cells": [
+              "Never expire",
+              "–",
+              "Yes",
+              "Yes"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-26"
+          },
+          {
+            "cells": [
+              "Written Full Report breakdown",
+              "No",
+              "Yes",
+              "Yes"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-26"
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Five questions cover most purchase decisions. The refund and cancellation details sit on the refund policy page."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is there a subscription?",
+      "answer": "No. Every pack is a one-time purchase. Your reports never expire, nothing auto-renews, and there is nothing to cancel."
+    },
+    {
+      "question": "How do I get a refund?",
+      "answer": "If a technical fault stopped your report from delivering, or you were charged twice, write to us through the contact form and we refund the payment. Details are on the [refund policy page](/refund/)."
+    },
+    {
+      "question": "Why does my free score differ from a paid report?",
+      "answer": "Both use the same measurements: facial symmetry, facial thirds and the other proportions behind your PSL score. The paid report adds the written breakdown of each dimension."
+    },
+    {
+      "question": "Can photo lighting change my score?",
+      "answer": "Yes. Take your photo in soft, even light with the camera at eye level and a neutral face. Harsh shadows move the measurements and can move your tier."
+    },
+    {
+      "question": "Do I need an account to pay?",
+      "answer": "No account is needed for the free daily score. Checkout opens directly when you buy a pack; your reports are tied to your purchase, not to a subscription."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Psl Rating",
+        "applicationCategory": "UtilitiesApplication",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Full Report",
+            "price": "4.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "5 Reports",
+            "price": "9.99",
+            "priceCurrency": "USD"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is there a subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Every pack is a one-time purchase. Your reports never expire, nothing auto-renews, and there is nothing to cancel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If a technical fault stopped your report from delivering, or you were charged twice, write to us through the contact form and we refund the payment."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
