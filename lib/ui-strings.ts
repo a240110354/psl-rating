@@ -72,7 +72,7 @@ export const en = {
   // Written Full Report (server route, metered — one free each day)
   reportTitle: "Written Full Report",
   reportIntro:
-    "A written breakdown of each dimension, the limiting feature and practical photo tips, generated from your measurements. One free each day, no account.",
+    "Send this photo and its measurements to our server for a breakdown and photo tips. One free written report per day when available.",
   reportButton: "Get the written Full Report",
   reportWorking: "Writing your report… this can take up to a minute.",
   reportQuota: "That's today's written report used. Yours resets tomorrow (UTC).",
@@ -92,9 +92,9 @@ export const en = {
   contactFailed: "That didn't go through. Please try again.",
   contactInvalid: "Add your email and a short message first.",
   pricingCloseTitle: "Start with the free score",
-  pricingCloseLine: "Every plan runs on the same scorer on the home page — one free score a day, no account.",
+  pricingCloseLine: "Compare photos with the same five measurements. No account required.",
   contactCloseTitle: "Score a face first",
-  contactCloseLine: "If your question is about a score, another photo often settles it — the free score gives one a day, no account.",
+  contactCloseLine: "Try another angle and compare the two sets of measurements.",
 } as const;
 
 const strings: Record<string, UiStrings> = { en };

@@ -8,12 +8,12 @@
     {
       "id": "data-categories",
       "title": "Data Categories",
-      "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) (source: the visitor; purpose: to do the job the visitor asked for; retention: only for the request; not kept after it unless the visitor saves it; processor: the visitor's own browser, or vision model via Site API catalog (Gemini Flash class) for the paid tools that run on a server; legal basis: contract); Account email (source: the visitor, at sign-in; purpose: sign-in, purchases and the receipts and notices that go with them; retention: while the account is open, then deleted on request; processor: the site's sign-in provider; legal basis: contract); Payment details (source: the visitor, at checkout; purpose: to take payment; retention: held by the payment provider, never by this site; processor: the hosted payment provider; legal basis: contract). No personal data beyond what is listed here is collected. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) (source: the visitor; purpose: to do the job the visitor asked for; retention: only for the request; not kept after it unless the visitor saves it; processor: the site's server, which calls a vision model (Gemini Flash class) for scoring; legal basis: contract); Account email (source: the visitor, at sign-in; purpose: sign-in, purchases and the receipts and notices that go with them; retention: while the account is open, then deleted on request; processor: the site's sign-in provider; legal basis: contract); Payment details (source: the visitor, at checkout; purpose: to take payment; retention: held by the payment provider, never by this site; processor: the hosted payment provider; legal basis: contract). No personal data beyond what is listed here is collected. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
       "id": "processors",
       "title": "Processors",
-      "body": "Who processes this data: the visitor's own browser, or vision model via Site API catalog (Gemini Flash class) for the paid tools that run on a server handles What a visitor gives the tool (files, text, settings); the site's sign-in provider handles Account email; the hosted payment provider handles Payment details. No other party receives it."
+      "body": "Who processes this data: the site's server, which calls a vision model (Gemini Flash class) for scoring, handles What a visitor gives the tool (files, text, settings); the site's sign-in provider handles Account email; the hosted payment provider handles Payment details. No other party receives it."
     },
     {
       "id": "retention",
@@ -33,7 +33,7 @@
     {
       "id": "your-files",
       "title": "Your Files",
-      "body": "The free score runs entirely in your browser: the photo is measured on your device and never leaves it. The paid written report is the one thing that uploads — it sends a downscaled copy of the photo to the site's server, which forwards it to the vision model for that single request and keeps nothing: the photo is processed for the request only, never stored, never used to train anything, and never shared. The site records only an anonymous summary of each job (such as its format and whether it succeeded), never a file's content or name."
+      "body": "Every report sends your photo to the site's server, where the face is detected and measured — facial symmetry, facial thirds, eye area, jaw and midface proportions — to produce your PSL score. The score is for entertainment and self-reference only."
     }
   ],
   "schema": {

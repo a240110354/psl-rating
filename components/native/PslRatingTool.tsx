@@ -216,8 +216,10 @@ export default function PslRatingTool({ strings, privacyHref }: Props) {
         body: JSON.stringify({
           clientRequestId: requestId,
           photoDataUrl,
-          deviceScore: report.score,
-          deviceSubScores: report.subScores,
+          score: report.score,
+          tier: report.tier,
+          subScores: report.subScores,
+          measurements: report.measurements,
         }),
       });
       if (reportRequestRef.current !== requestId) return;

@@ -38,7 +38,7 @@
     {
       "id": "your-content",
       "title": "Your Content",
-      "body": "Files, text and settings you provide stay yours. The site uses them only to do the processing you asked for, and processing that runs in your browser does not send your content to the operator. You are responsible for the content you provide and for how you use the results."
+      "body": "Files, text and settings you provide stay yours. The site uses them only to do the processing you asked for, which runs on the site's server: your content is sent there for the request and is not kept or shared beyond that. You are responsible for the content you provide and for how you use the results."
     },
     {
       "id": "intellectual-property",

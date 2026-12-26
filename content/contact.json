@@ -13,31 +13,31 @@
   "sections": [
     {
       "id": "what-to-write",
-      "title": "What to write about",
-      "body": "One place per kind of message, with what helps us act on it.",
+      "title": "What to include",
+      "body": "Start with the part of the result you have a question about. Keep the photo private. A few details from the score panel are enough.",
       "items": [
         {
-          "title": "A score that looks wrong",
-          "body": "Tell us the photo you uploaded (lighting, angle, expression) and the score or tier you expected. A description of what looked off is enough — we re-check the measurements."
+          "title": "An unexpected score",
+          "body": "Give the score, the tier and the measurement that surprised you. If your symmetry score changed between photos, for example, mention the camera angle and lighting in each."
         },
         {
-          "title": "A paid report or billing question",
-          "body": "Which pack you bought, roughly when, and what went wrong. Prices and what each pack includes are on the [pricing page](/pricing/)."
+          "title": "A written report",
+          "body": "Tell us when you requested it and what appeared instead. Include a report ID if you have one. See [pricing](/pricing/) for the difference between free scores and planned packs."
         },
         {
-          "title": "Privacy and deletion requests",
-          "body": "Say which photo or report you want deleted. How photos are handled is described in the [privacy policy](/privacy/)."
+          "title": "Privacy or deletion",
+          "body": "Identify the message or report by date and reference. The [privacy policy](/privacy/) explains what the site keeps. Don’t send ID documents."
         },
         {
-          "title": "A missing feature or a bug",
-          "body": "What you tried to do, in which browser, and what happened instead. You can try it again on the [home page](/) first and send us what you see."
+          "title": "A file that won’t open",
+          "body": "Include your device, browser, image format, approximate file size and the exact error. Let us know if the sample photo worked in the [PSL test](/)."
         }
       ]
     },
     {
       "id": "what-we-cannot-help-with",
-      "title": "What we cannot help with",
-      "body": "The score is for entertainment and self-reference only. We do not give looksmaxxing routines, medical or cosmetic advice, or judgments of real people beyond the photo you upload of yourself."
+      "title": "Where our help stops",
+      "body": "We can explain what the measurements mean. We don’t rate people by email, recommend looksmaxxing routines or give medical or cosmetic advice."
     }
   ],
   "schema": {

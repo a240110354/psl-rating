@@ -17,7 +17,7 @@ const FREE_REPORTS_PER_DAY = 1; // anonymous hard cap (backend contract be-2)
 const REPORTS_PER_HOUR_PER_IP = 3;
 const CONTACT_PER_HOUR_PER_IP = 5;
 const MAX_EVENTS_PER_VISITOR = 300;
-const MAX_PHOTO_BASE64_CHARS = 6_000_000; // ~4 MB photo; the tool sends measurements only
+const MAX_PHOTO_BASE64_CHARS = 6_000_000; // ~4 MB photo; used transiently, not stored
 
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), {
@@ -115,7 +115,7 @@ export async function handleShipsiteApi(request, env, ctx) {
 
 // ---------------------------------------------------------------- report ---
 // POST /api/report/generate — the written Full Report. Body: score, tier,
-// subScores, measurements (numbers only; the photo never leaves the device),
+// subScores, measurements (the server receives the photo but forwards only numbers and tier),
 // optional clientRequestId. Errors: 400 invalid_request, 401 turnstile_failed,
 // 402 allowance_exceeded, 413 file_too_large, 429 rate_limited,
 // 503 api_key_missing / ai_unavailable.
@@ -139,7 +139,7 @@ async function generateReport(request, env) {
       typeof body?.measurements !== "object" || body.measurements === null) {
     return fail(400, "invalid_request", "Send score (0–8), tier, subScores and measurements.");
   }
-  if (typeof body?.photoBase64 === "string" && body.photoBase64.length > MAX_PHOTO_BASE64_CHARS) {
+  if (typeof body?.photoDataUrl === "string" && body.photoDataUrl.length > MAX_PHOTO_BASE64_CHARS) {
     return fail(413, "file_too_large", "Keep the photo under 4 MB.");
   }
 
