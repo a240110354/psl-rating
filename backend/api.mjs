@@ -72,6 +72,29 @@ function db(env) {
   return env.DB;
 }
 
+// Schema-ensure: the Worker owns no migration step, so the three tables its
+// queries name are created on first use. The promise is cached at module
+// level, so the batch runs once per isolate; concurrent requests await the
+// same promise. Throws db_unbound like db() does, so the routes' existing
+// try/catch handling stays intact.
+let schemaReady = null;
+function ensureSchema(env) {
+  if (!schemaReady) {
+    schemaReady = db(env).batch([
+      db(env).prepare(
+        "CREATE TABLE IF NOT EXISTS shipsite_contact_messages (id TEXT PRIMARY KEY, path TEXT, payload TEXT, created_at TEXT)"
+      ),
+      db(env).prepare(
+        "CREATE TABLE IF NOT EXISTS report_usage (id TEXT PRIMARY KEY, visitor_id TEXT, ip_hash TEXT, day TEXT, report_id TEXT, created_at TEXT)"
+      ),
+      db(env).prepare(
+        "CREATE TABLE IF NOT EXISTS deep_reports (id TEXT PRIMARY KEY, visitor_id TEXT, score_data TEXT, report_text TEXT, created_at TEXT)"
+      ),
+    ]);
+  }
+  return schemaReady;
+}
+
 async function countRows(env, sql, params) {
   const { results } = await db(env).prepare(sql).bind(...params).all();
   return results?.[0]?.n ?? 0;
@@ -139,6 +162,7 @@ async function generateReport(request, env) {
       typeof body?.measurements !== "object" || body.measurements === null) {
     return fail(400, "invalid_request", "Send score (0–8), tier, subScores and measurements.");
   }
+  const tier = body.tier;
   if (typeof body?.photoDataUrl === "string" && body.photoDataUrl.length > MAX_PHOTO_BASE64_CHARS) {
     return fail(413, "file_too_large", "Keep the photo under 4 MB.");
   }
@@ -152,6 +176,7 @@ async function generateReport(request, env) {
   if (env.TURNSTILE_SECRET_KEY) return fail(503, "verification_unavailable", "Report verification is not available yet.");
 
   try {
+    await ensureSchema(env);
     const day = utcDay();
     const hourAgo = new Date(Date.now() - 3_600_000).toISOString();
     const [usedToday, usedHour] = await Promise.all([
@@ -230,6 +255,7 @@ async function planStatus(request, env) {
   const { vid, cookie } = visitorId(request, url);
   let usedToday = 0;
   try {
+    await ensureSchema(env);
     usedToday = await countRows(env, "SELECT COUNT(*) AS n FROM report_usage WHERE visitor_id = ?1 AND day = ?2", [vid, utcDay()]);
   } catch (error) {
     if (String(error?.message ?? error).includes("db_unbound")) {
@@ -271,6 +297,7 @@ async function contactMessage(request, env) {
   }
   const ipHash = await sha256Hex(`contact:${visitorIp(request)}:${env.SHIPSITE_PROJECT_ID ?? ""}`);
   try {
+    await ensureSchema(env);
     const hourAgo = new Date(Date.now() - 3_600_000).toISOString();
     const usedHour = await countRows(
       env,
