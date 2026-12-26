@@ -822,3 +822,11 @@ textarea.psl-input {
     width: 100%;
   }
 }
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/hanken-grotesk-latin.woff2') format('woff2');
+}
+body { margin: 0; }
+main > .psl-page-head.ss-container { grid-column: feature; inline-size: auto; margin-inline: 0; }

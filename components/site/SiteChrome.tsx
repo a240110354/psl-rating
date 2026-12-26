@@ -1,3 +1,6 @@
+"use client";
+
+import { usePathname } from "next/navigation";
 // The site's chrome: the header (brand mark, the nav row, one action on the
 // right) and the footer (link groups and the small print). Both wrap the kit's
 // Header/Footer, which mount SiteEvents themselves, so every page that renders
@@ -19,9 +22,10 @@ export function SiteSkipLink({ language }: { language: string }) {
   );
 }
 
-export function SiteHeader({ config, route }: { config: SiteConfig; route?: Route }) {
+export function SiteHeader({ config, route, currentPath }: { config: SiteConfig; route?: Route; currentPath?: string }) {
   const strings = uiStringsFor(config.language);
-  const current = route?.path ?? "/";
+  const pathname = usePathname();
+  const current = currentPath ?? pathname ?? route?.path ?? "/";
   return (
     <Header
       className="psl-header"

@@ -1,18 +1,9 @@
 {
   "title": "Pricing – Free PSL Score, Full Report $4.99 | Psl Rating",
-  "description": "Rate your face free: 1 PSL score a day without signing in. Full Report $4.99 or 5 Reports $9.99, one-time, never expire. No subscription.",
+  "description": "Compare the free PSL score with planned report packs: $4.99 for one or $9.99 for five. Paid packs are not yet available.",
   "h1": "Pricing – Free PSL Score, Full Report $4.99",
-  "heroText": "Psl Rating charges only when you want more than the free daily score. Pick a one-time pack, pay once, and your reports never expire. Nothing here renews, so there is nothing to cancel.",
-  "ctas": [
-    {
-      "label": "Get the Full Report",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "full-report",
-      "provider": "stripe"
-    }
-  ],
+  "heroText": "Score a photo for free without an account. Paid report packs are coming soon. The planned prices below are one-time charges, not subscriptions.",
+  "ctas": [],
   "sections": [
     {
       "id": "plans",
