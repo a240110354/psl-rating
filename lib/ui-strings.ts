@@ -1,54 +1,103 @@
-// The words the site's own code writes, in every language the site serves.
-//
-// Page copy lives in content/*.json. Everything else a visitor reads comes
-// from here: a tool's labels, buttons, placeholders, progress and result
-// states, error messages and their fixes, aria-labels, the header's and the
-// footer's own words. A component never writes a sentence inline.
-//
-// How a page uses it: the page (a server component) knows its language
-// (the resolved locale's code, or siteConfig.language) and passes
-// `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
+// Every word the site's own code writes for a visitor comes from here, by key.
+// Pages pass uiStringsFor(language) to client tools as props; a client component
+// never imports lib/site-config. Approved page copy lives in content/*.json —
+// these are only the tool's own states, controls and chrome words.
 
-/** Every string the site's code uses, in the primary language. */
-const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
-} satisfies Record<string, string>;
+export type UiStrings = typeof en;
 
-export type UiStringKey = keyof typeof primary;
-export type UiStrings = Record<UiStringKey, string>;
+export const en = {
+  // Chrome
+  skipToContent: "Skip to content",
+  menuOpen: "Open menu",
+  menuClose: "Close menu",
+  brandName: "Psl Rating",
+  headerCta: "Rate my photo",
+  privacyPolicyLink: "privacy policy",
+  backHome: "Back to the rating tool",
 
-/** Each secondary language, keyed by its locale code ("es", "pt"). Written
- * for that market, not translated word for word: its examples, units and
- * genres are the ones its visitors know. A key left out shows the primary
- * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
-};
+  // The rating tool
+  toolLabel: "PSL face rating tool",
+  fileLabel: "Your photo",
+  choosePhoto: "Choose photo",
+  rechoosePhoto: "Choose a different photo",
+  dragHere: "or drop it here",
+  dropHint: "One clear, front-facing photo. JPG, PNG or WebP.",
+  rateReady: "Rate my photo",
+  rateNotReady: "Add a photo to rate",
+  stageLoadModel: "Loading the face model (about 18 MB, first run only)…",
+  stageDetect: "Detecting the face and measuring proportions…",
 
-/** The strings of one language, the primary text filling any key it lacks. */
+  // Result card
+  scoreTitle: "Your PSL score",
+  scoreOutOf: "out of 8",
+  tierLabel: "Tier",
+  dimensionTitle: "What went into the score",
+  measurementTitle: "The measurements behind it",
+  subScores: {
+    symmetry: "Facial symmetry",
+    facialThirds: "Facial thirds",
+    eyeArea: "Eye area",
+    jawline: "Jawline",
+    midface: "Midface ratio",
+  },
+  measurements: {
+    faceWidth: "Face width",
+    faceHeight: "Face height",
+    symmetryIndex: "Symmetry index",
+    thirds: "Thirds (upper / mid / lower)",
+    interocular: "Interocular distance",
+    canthalTilt: "Canthal tilt",
+    eyeOpenness: "Eye openness",
+    jawToCheek: "Jaw-to-cheek width",
+    midfaceRatio: "Midface ratio",
+  },
+  downloadJson: "Download report (JSON)",
+  resultNote: "How your photo is handled: see the",
+  sampleNote: "Sample photo — a public-domain portrait, run through the same tool.",
+
+  // Errors (the no-face message carries the words "no face" and never "score")
+  errorNoFace:
+    "We found no face in this photo. Use a clear, front-facing photo with one face and try again.",
+  errorUnsupported: "That file type isn't supported. Use a JPG, PNG or WebP photo.",
+  errorTooLarge: "That photo is over 10 MB. Choose a smaller one or compress it first.",
+  errorModel: "The face model didn't load. Check your connection and try again.",
+  errorTryAnother: "Choose a different photo",
+
+  // Sample photo
+  trySample: "Try a sample photo",
+  sampleLoading: "Fetching the sample photo…",
+  backToMine: "Back to my photo",
+
+  // Written Full Report (server route, metered — one free each day)
+  reportTitle: "Written Full Report",
+  reportIntro:
+    "A written breakdown of each dimension, the limiting feature and practical photo tips, generated from your measurements. One free each day, no account.",
+  reportButton: "Get the written Full Report",
+  reportWorking: "Writing your report… this can take up to a minute.",
+  reportQuota: "That's today's written report used. Yours resets tomorrow (UTC).",
+  reportBusy: "The report writer is busy right now. Try again in a minute.",
+  reportNotConnected:
+    "The written report isn't connected yet — the site's model isn't set up on the operator's side. Your PSL score above is not affected.",
+  reportError: "The report didn't come through. Your score is safe — try again in a minute.",
+  reportIdLabel: "Report",
+  retry: "Try again",
+
+  // Contact form
+  contactEmailLabel: "Your email",
+  contactMessageLabel: "Your message",
+  contactSend: "Send message",
+  contactSending: "Sending…",
+  contactSent: "Thanks — your message is stored. We reply by email.",
+  contactFailed: "That didn't go through. Please try again.",
+  contactInvalid: "Add your email and a short message first.",
+  pricingCloseTitle: "Start with the free score",
+  pricingCloseLine: "Every plan runs on the same scorer on the home page — one free score a day, no account.",
+  contactCloseTitle: "Score a face first",
+  contactCloseLine: "If your question is about a score, another photo often settles it — the free score gives one a day, no account.",
+} as const;
+
+const strings: Record<string, UiStrings> = { en };
+
 export function uiStringsFor(language: string): UiStrings {
-  const code = (language || "").trim().toLowerCase();
-  const own = translations[code] ?? translations[code.split("-")[0]] ?? {};
-  return { ...primary, ...own } as UiStrings;
-}
-
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
-export function formatMessage(template: string, values: Record<string, string | number>): string {
-  return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
-}
-
-/** A number as this language writes it (1,234.5 or 1.234,5). */
-export function formatNumber(value: number, language: string, options?: Intl.NumberFormatOptions): string {
-  return new Intl.NumberFormat(language || "en", options).format(value);
-}
-
-/** A price in its own currency, as this language writes it (R$ 29,90, 9,99 €). */
-export function formatPrice(amount: number, currency: string, language: string): string {
-  return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
+  return strings[language] ?? en;
 }

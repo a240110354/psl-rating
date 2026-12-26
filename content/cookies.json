@@ -1,24 +1,25 @@
 {
-  "title": "Cookie Policy – Psl Rating",
-  "description": "The cookies Psl Rating uses: keeping you signed in and remembering your allowance. No advertising cookies.",
+  "title": "Cookie Policy — Psl Rating",
+  "description": "Cookie Policy for Psl Rating: data practices, commitments, and how to reach the operator.",
   "h1": "Cookie Policy",
-  "heroText": "Psl Rating uses as few cookies as the site needs to work.",
+  "heroText": "This page states the cookie policy for Psl Rating. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "cookies-used",
-      "title": "Cookies we use",
-      "body": "When you sign in with Google, a login cookie keeps you signed in so your free monthly allowance and purchased reports stay attached to your account. Without signing in, the free daily allowance is remembered without an account."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "no-ads",
-      "title": "No advertising cookies",
-      "body": "The site runs no advertising network, so no advertising or cross-site tracking cookies are set. Questions about this go through the contact form."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Cookie Policy"
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-26"
   }
 }

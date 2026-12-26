@@ -1,29 +1,45 @@
 {
-  "title": "Privacy Policy – Psl Rating",
-  "description": "What Psl Rating does with your photo: every report sends your input to our server for analysis, and this page says what is kept and what is not.",
+  "title": "Privacy Policy — Psl Rating",
+  "description": "Privacy Policy for Psl Rating: data practices, commitments, and how to reach the operator.",
   "h1": "Privacy Policy",
-  "heroText": "This page says what Psl Rating collects when you score a face and what happens to it afterwards.",
+  "heroText": "This page states the privacy policy for Psl Rating. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "photos",
-      "title": "Your photo",
-      "body": "Every report sends your photo to the site's server, where the face is detected and measured — facial symmetry, facial thirds, eye area, jaw and midface proportions — to produce your PSL score. The score is for entertainment and self-reference only."
+      "id": "data-categories",
+      "title": "Data Categories",
+      "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) (source: the visitor; purpose: to do the job the visitor asked for; retention: only for the request; not kept after it unless the visitor saves it; processor: the visitor's own browser, or vision model via Site API catalog (Gemini Flash class) for the paid tools that run on a server; legal basis: contract); Account email (source: the visitor, at sign-in; purpose: sign-in, purchases and the receipts and notices that go with them; retention: while the account is open, then deleted on request; processor: the site's sign-in provider; legal basis: contract); Payment details (source: the visitor, at checkout; purpose: to take payment; retention: held by the payment provider, never by this site; processor: the hosted payment provider; legal basis: contract). No personal data beyond what is listed here is collected. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "accounts-payments",
-      "title": "Accounts and payments",
-      "body": "Signing in with Google shares your email address so your free monthly allowance and purchased reports can be attached to your account. Payments run through Stripe; we never see your card details."
+      "id": "processors",
+      "title": "Processors",
+      "body": "Who processes this data: the visitor's own browser, or vision model via Site API catalog (Gemini Flash class) for the paid tools that run on a server handles What a visitor gives the tool (files, text, settings); the site's sign-in provider handles Account email; the hosted payment provider handles Payment details. No other party receives it."
     },
     {
-      "id": "changes",
-      "title": "Questions and changes",
-      "body": "If this policy changes, the change is published on this page. For deletion requests or questions about any of the above, use the contact form."
+      "id": "retention",
+      "title": "Retention",
+      "body": "How long each kind of data is kept: What a visitor gives the tool (files, text, settings): only for the request; not kept after it unless the visitor saves it; Account email: while the account is open, then deleted on request; Payment details: held by the payment provider, never by this site. When that period ends, the data is deleted."
+    },
+    {
+      "id": "rights-contact",
+      "title": "Rights/Contact",
+      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "The free score runs entirely in your browser: the photo is measured on your device and never leaves it. The paid written report is the one thing that uploads — it sends a downscaled copy of the photo to the site's server, which forwards it to the vision model for that single request and keeps nothing: the photo is processed for the request only, never stored, never used to train anything, and never shared. The site records only an anonymous summary of each job (such as its format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Privacy Policy"
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "dateModified": "2026-12-26"
   }
 }

@@ -1,30 +1,25 @@
 {
-  "title": "Refund Policy – Psl Rating",
-  "description": "One-time purchases on Psl Rating never expire and nothing renews. If a report fails to deliver or you were charged twice, we refund you.",
+  "title": "Refund Policy — Psl Rating",
+  "description": "Refund Policy for Psl Rating: data practices, commitments, and how to reach the operator.",
   "h1": "Refund Policy",
-  "heroText": "Paid packs are one-time purchases that never expire, and nothing auto-renews — so there is no subscription to cancel. We refund when something goes wrong on our side.",
-  "ctas": [
-    {
-      "label": "Request a refund",
-      "href": "/contact/",
-      "primary": true
-    }
-  ],
+  "heroText": "This page states the refund policy for Psl Rating. Practices change only after this page is updated.",
+  "ctas": [],
   "sections": [
     {
-      "id": "when-we-refund",
-      "title": "When we refund",
-      "body": "Write through the contact form if a technical fault stopped your report from delivering, if a report failed repeatedly, or if you were charged more than once for the same pack. Tell us which pack you bought and roughly when, and we refund the payment."
+      "id": "refund",
+      "title": "Refund",
+      "body": "Payments are taken by a hosted payment provider; this site never sees or stores your card details. Prices and any tax that applies are shown at checkout. A one-off purchase takes effect when the payment succeeds and does not renew. Refunds: within 14 days of a charge, if you have not used the paid allowance that charge covers, ask through the site's contact options for a full refund. A period or allowance already used is not refunded, except where the law requires it. If a fault of ours keeps a paid feature from working, ask for a refund in proportion. Nothing here limits the rights you have under the consumer law of where you live."
     },
     {
-      "id": "what-is-not-refundable",
-      "title": "What is not refundable",
-      "body": "A report that delivered correctly is not refundable because it was consumed at purchase — like any delivered digital product. If a score looks wrong to you, that is a different conversation: the contact page says what to include so we can re-check it."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Refund Policy"
+    "@type": "WebPage",
+    "name": "Refund Policy",
+    "dateModified": "2026-12-26"
   }
 }
