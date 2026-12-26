@@ -1,0 +1,276 @@
+{
+  "title": "Psl Rating – Free PSL Test, Score Your Face From One Photo",
+  "description": "Psl Rating scores your face from one photo on the 0–8 PSL scale, with a tier name and per-dimension sub-scores. One free report a day, and no sign-up to start.",
+  "h1": "Free PSL Rating – Score Your Face From One Photo",
+  "heroText": "Pick a front-facing photo and get your PSL score from 0 to 8 in seconds, with a tier name and sub-scores for symmetry, facial thirds, eye area, jawline and midface proportions. Your first report each day is free and you do not need an account. When the daily one is used, you can sign in with Google for more free reports, or buy a Full Report for $4.99 once.",
+  "ctas": [
+    {
+      "label": "Rate my photo",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See the Full Report",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the PSL test works",
+      "body": "Three steps, and the whole thing takes under a minute.",
+      "steps": [
+        {
+          "title": "1. Choose a photo",
+          "body": "Use a clear, front-facing photo in good light. Harsh shadows, sunglasses or a tilted head hide the measurements the scale needs."
+        },
+        {
+          "title": "2. Get your score",
+          "body": "The tool finds your face, maps its landmarks and measures symmetry, facial thirds, eye area, jaw and midface proportions. You get a PSL score out of 8, a tier name and a sub-score for each dimension."
+        },
+        {
+          "title": "3. Keep and compare",
+          "body": "Save the result, then rate a different photo to see how lighting, angle and framing change the numbers. Each report is scored the same way, so your results are comparable across photos."
+        }
+      ]
+    },
+    {
+      "id": "what-the-score-measures",
+      "title": "What the score measures",
+      "body": "PSL is a face rating scale from the looksmaxxing community. Instead of one vague number, this report breaks the score into the proportions raters actually argue about.",
+      "items": [
+        {
+          "title": "Symmetry",
+          "body": "How closely the left half of your face mirrors the right, measured from the mapped landmarks rather than judged by eye."
+        },
+        {
+          "title": "Facial thirds",
+          "body": "The balance between your hairline-to-brow, brow-to-nose and nose-to-chin sections. Faces close to even thirds read as proportionate."
+        },
+        {
+          "title": "Eye area",
+          "body": "Eye spacing and eye shape relative to face width, including canthal tilt — whether the outer corner of the eye sits higher or lower than the inner corner."
+        },
+        {
+          "title": "Jawline definition",
+          "body": "Jaw width against cheek width, plus chin prominence. A defined jaw carries weight on the scale but it is one dimension, not the whole score."
+        },
+        {
+          "title": "Midface proportions",
+          "body": "The length and width of the middle of your face, from eye line to nose base, measured against your lower face."
+        },
+        {
+          "title": "Facial harmony",
+          "body": "Whether the features fit together — a strong nose, jaw and eye area can each measure fine alone and still clash as a set."
+        }
+      ]
+    },
+    {
+      "id": "scale-overview",
+      "title": "The PSL scale, 0 to 8",
+      "body": "PSL scores run from 0 to 8, and each band has a tier name the community uses. Sites such as PSL Scale publish their own tier charts, and PSL Scale (.net) scores faces from facial landmark measurements; boundaries shift a little between communities, so treat the tiers as bands, not rankings of real people.",
+      "table": {
+        "caption": "PSL scale tiers, as published by PSL Scale",
+        "columns": [
+          "Score range",
+          "Tier",
+          "What it means"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "7.75 – 8",
+              "True Adam / True Eve",
+              "The highest band on the scale"
+            ],
+            "status": "working",
+            "recordKey": "psl-tier-true-adam",
+            "evidenceRefs": [
+              "ev_048"
+            ],
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://pslscale.com/"
+          },
+          {
+            "cells": [
+              "6.5 – 7.75",
+              "Chad / Stacy",
+              "A very high score on the scale"
+            ],
+            "status": "working",
+            "recordKey": "psl-tier-chad",
+            "evidenceRefs": [
+              "ev_048"
+            ],
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://pslscale.com/"
+          },
+          {
+            "cells": [
+              "6 – 6.5",
+              "Chadlite / Stacylite",
+              "A high score"
+            ],
+            "status": "working",
+            "recordKey": "psl-tier-chadlite",
+            "evidenceRefs": [
+              "ev_048"
+            ],
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://pslscale.com/"
+          },
+          {
+            "cells": [
+              "5 – 6",
+              "HTN / HTB",
+              "The upper-middle band"
+            ],
+            "status": "working",
+            "recordKey": "psl-tier-htn",
+            "evidenceRefs": [
+              "ev_048"
+            ],
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://pslscale.com/"
+          },
+          {
+            "cells": [
+              "3.5 – 5",
+              "MTN / MTB",
+              "The middle band"
+            ],
+            "status": "working",
+            "recordKey": "psl-tier-mtn",
+            "evidenceRefs": [
+              "ev_048"
+            ],
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://pslscale.com/"
+          },
+          {
+            "cells": [
+              "2 – 3.5",
+              "LTN / LTB",
+              "A lower band"
+            ],
+            "status": "working",
+            "recordKey": "psl-tier-ltn",
+            "evidenceRefs": [
+              "ev_048"
+            ],
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://pslscale.com/"
+          },
+          {
+            "cells": [
+              "0 – 2",
+              "Very low range",
+              "The lowest band on the scale"
+            ],
+            "status": "working",
+            "recordKey": "psl-tier-very-low",
+            "evidenceRefs": [
+              "ev_048"
+            ],
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://pslscale.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-26"
+      }
+    },
+    {
+      "id": "get-started",
+      "title": "Get your score",
+      "body": "The tool is right above. One photo, one score, and your first report of the day is free."
+    },
+    {
+      "id": "faq",
+      "title": "FAQ",
+      "body": "Questions the sections above do not already answer. If yours is not here, write to us through the form on the [contact page](/contact/), or read the [Full Report pricing](/pricing/) before you buy."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does PSL mean, and is it the same as a 1–10 rating?",
+      "answer": "PSL stands for the looksmaxxing community's rating scale, named after the PUAhate forum's PSL subculture. It runs from 0 to 8, where 4 marks the middle, so it is stricter than a casual 1–10 rating: a PSL 6 is a very high score, not a mild compliment. A PSL test scores measured proportions rather than a gut impression."
+    },
+    {
+      "question": "What kind of photo works best?",
+      "answer": "A straight-on, front-facing photo in even light, with your whole face visible and nothing covering it. Side angles change your measured facial thirds and jawline, and shadows can shift the symmetry numbers, so the score follows the photo, not only the face."
+    },
+    {
+      "question": "Can two photos of the same face get different scores?",
+      "answer": "Yes. The tool measures what is in the picture, so lighting, angle and distance all move the numbers. Nothing here promises that the same face always gets the same score — rating a couple of photos and reading the range is more useful than treating one number as final."
+    },
+    {
+      "question": "Is this a medical or professional assessment?",
+      "answer": "No. Psl Rating is an independent site run by its owner, and the score is for entertainment and self-reference only. It is not a scientific beauty measurement, not medical advice, and not a judgment of your worth, and the site is meant for visitors 18 and over. Questions or a result that looks wrong? Write through the form on the [contact page](/contact/). See the [privacy policy](/privacy/) for what happens to your photo."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Psl Rating",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web",
+        "description": "Scores a face photo on the 0–8 PSL scale with a tier name and per-dimension sub-scores.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free daily report",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Full Report",
+            "price": "4.99",
+            "priceCurrency": "USD",
+            "@id": "https://site.example/pricing/#report-single"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does PSL mean, and is it the same as a 1–10 rating?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PSL stands for the looksmaxxing community's rating scale, named after the PUAhate forum's PSL subculture. It runs from 0 to 8, where 4 marks the middle, so it is stricter than a casual 1–10 rating: a PSL 6 is a very high score, not a mild compliment. A PSL test scores measured proportions rather than a gut impression."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What kind of photo works best?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A straight-on, front-facing photo in even light, with your whole face visible and nothing covering it. Side angles change your measured facial thirds and jawline, and shadows can shift the symmetry numbers, so the score follows the photo, not only the face."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can two photos of the same face get different scores?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The tool measures what is in the picture, so lighting, angle and distance all move the numbers. Nothing here promises that the same face always gets the same score — rating a couple of photos and reading the range is more useful than treating one number as final."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this a medical or professional assessment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Psl Rating is an independent site run by its owner, and the score is for entertainment and self-reference only. It is not a scientific beauty measurement, not medical advice, and not a judgment of your worth, and the site is meant for visitors 18 and over."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

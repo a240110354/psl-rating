@@ -1,0 +1,29 @@
+{
+  "title": "Privacy Policy – Psl Rating",
+  "description": "What Psl Rating does with your photo: every report sends your input to our server for analysis, and this page says what is kept and what is not.",
+  "h1": "Privacy Policy",
+  "heroText": "This page says what Psl Rating collects when you score a face and what happens to it afterwards.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "photos",
+      "title": "Your photo",
+      "body": "Every report sends your photo to the site's server, where the face is detected and measured — facial symmetry, facial thirds, eye area, jaw and midface proportions — to produce your PSL score. The score is for entertainment and self-reference only."
+    },
+    {
+      "id": "accounts-payments",
+      "title": "Accounts and payments",
+      "body": "Signing in with Google shares your email address so your free monthly allowance and purchased reports can be attached to your account. Payments run through Stripe; we never see your card details."
+    },
+    {
+      "id": "changes",
+      "title": "Questions and changes",
+      "body": "If this policy changes, the change is published on this page. For deletion requests or questions about any of the above, use the contact form."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy Policy"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Refund Policy – Psl Rating",
+  "description": "One-time purchases on Psl Rating never expire and nothing renews. If a report fails to deliver or you were charged twice, we refund you.",
+  "h1": "Refund Policy",
+  "heroText": "Paid packs are one-time purchases that never expire, and nothing auto-renews — so there is no subscription to cancel. We refund when something goes wrong on our side.",
+  "ctas": [
+    {
+      "label": "Request a refund",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "when-we-refund",
+      "title": "When we refund",
+      "body": "Write through the contact form if a technical fault stopped your report from delivering, if a report failed repeatedly, or if you were charged more than once for the same pack. Tell us which pack you bought and roughly when, and we refund the payment."
+    },
+    {
+      "id": "what-is-not-refundable",
+      "title": "What is not refundable",
+      "body": "A report that delivered correctly is not refundable because it was consumed at purchase — like any delivered digital product. If a score looks wrong to you, that is a different conversation: the contact page says what to include so we can re-check it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Refund Policy"
+  }
+}

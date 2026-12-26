@@ -1,0 +1,29 @@
+{
+  "title": "Terms of Service – Psl Rating",
+  "description": "The terms for using Psl Rating: what the tool gives, what you may upload, and that scores are for entertainment and self-reference only.",
+  "h1": "Terms of Service",
+  "heroText": "By using Psl Rating you agree to the terms below.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "The service",
+      "body": "Psl Rating scores a face photo you upload on the 0–8 PSL scale, with a tier and per-dimension sub-scores. The score is for entertainment and self-reference only and is not a professional assessment of appearance, health or identity."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "What you may upload",
+      "body": "Upload only photos of yourself or photos you have permission to use. Do not upload photos of children, or use a result to harass or embarrass anyone."
+    },
+    {
+      "id": "purchases",
+      "title": "Purchases",
+      "body": "Paid packs are one-time purchases and never expire. Refund terms are on the refund policy page, and billing questions are answered on the pricing page."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Service"
+  }
+}

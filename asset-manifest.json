@@ -1,0 +1,16 @@
+{
+  "available": [
+    "/images/entities/psl-tier-true-adam.svg",
+    "/images/entities/psl-tier-chad.svg",
+    "/images/entities/psl-tier-chadlite.svg",
+    "/images/entities/psl-tier-htn.svg",
+    "/images/entities/psl-tier-mtn.svg",
+    "/images/entities/psl-tier-ltn.svg",
+    "/images/entities/psl-tier-very-low.svg",
+    "/images/entities/price.svg",
+    "/images/entities/reports-included.svg",
+    "/images/entities/never-expire.svg",
+    "/images/entities/written-full-report-breakdown.svg"
+  ],
+  "missing": []
+}
