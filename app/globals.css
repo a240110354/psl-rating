@@ -830,3 +830,27 @@ textarea.psl-input {
 }
 body { margin: 0; }
 main > .psl-page-head.ss-container { grid-column: feature; inline-size: auto; margin-inline: 0; }
+
+/* Keep keyboard access in the header gutter without taking up a row. */
+a.ss-skip-link {
+  position: fixed;
+  top: 12px;
+  left: max(20px, (100vw - 1160px) / 2);
+  z-index: 100;
+  transform: translateY(calc(-100% - 24px));
+  padding: 10px 18px;
+  background: var(--accent);
+  color: white;
+  border-radius: var(--radius-control);
+}
+a.ss-skip-link:focus { transform: none; outline: 3px solid var(--ink); outline-offset: 2px; }
+.psl-tool.is-empty {grid-template-columns:minmax(0,1fr)}
+.psl-tool.is-empty .psl-tool-col:empty {display:none}
+.psl-tool.is-empty .psl-drop {min-height:clamp(270px,38vh,420px);background:#deefee; text-align:center}
+.psl-tool.is-empty .psl-drop:is(:hover,.is-dragover) {background:#c5e4e2;border-color:var(--accent)}
+.psl-tool .psl-drop-title {min-width:min(100%,260px);min-height:56px}
+.psl-tool.is-empty .psl-sample-row {justify-content:center}
+.psl-json {min-width:0;max-width:100%}
+.psl-json summary {cursor:pointer; color:var(--accent);text-decoration:underline;min-height:32px}
+.psl-json pre {white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}
+.psl-score-card {min-width:0}

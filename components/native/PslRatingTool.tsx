@@ -288,7 +288,7 @@ export default function PslRatingTool({ strings, privacyHref }: Props) {
         accept="image/jpeg,image/png,image/webp"
         data-tool-input="photo"
         aria-label={strings.fileLabel}
-        aria-describedby="psl-drop-hint"
+        aria-describedby={previewUrl ? undefined : "psl-drop-hint"}
         onChange={onPick}
       />
       {previewUrl ? (
@@ -319,7 +319,10 @@ export default function PslRatingTool({ strings, privacyHref }: Props) {
               strokeLinejoin="round"
             />
           </svg>
-          <span className="psl-drop-title">{strings.choosePhoto}</span>
+          <button type="button" className="psl-btn psl-drop-title" onClick={event => {
+            event.stopPropagation();
+            inputRef.current?.click();
+          }}>{strings.choosePhoto}</button>
           <span className="psl-drop-hint" id="psl-drop-hint">
             {strings.dropHint} {strings.dragHere}
           </span>
@@ -389,7 +392,7 @@ export default function PslRatingTool({ strings, privacyHref }: Props) {
   return (
     <section
       id="psl-tool"
-      className="psl-tool capability"
+      className={`psl-tool capability${!report && phase !== "working" ? " is-empty" : ""}`}
       data-capability="psl-face-rating"
       data-operation="tool-spec"
       data-state={dataState}
@@ -427,6 +430,7 @@ export default function PslRatingTool({ strings, privacyHref }: Props) {
             <span className="psl-fine">{strings.sampleNote}</span>
           )}
         </div>
+        {report && phase !== "working" && !sampleInUse ? reportBlock : null}
       </div>
       <div className="psl-tool-col">
         {phase === "working" ? (
@@ -444,15 +448,6 @@ export default function PslRatingTool({ strings, privacyHref }: Props) {
           </div>
         ) : report ? (
           <div className="psl-in psl-score-card">
-            <pre
-              
-              data-tool-output=""
-              >{JSON.stringify({
-                  score: report.score,
-                  tier: report.tier,
-                  subScores: report.subScores,
-                  measurements: report.measurements,
-                })}</pre>
             <div className="psl-score-line">
               <span className="psl-score-value">{report.score.toFixed(1)}</span>
               <span className="psl-score-out">{strings.scoreOutOf}</span>
@@ -527,7 +522,7 @@ export default function PslRatingTool({ strings, privacyHref }: Props) {
                 </div>
               </dl>
             </div>
-            {reportBlock}
+
             <div className="psl-result-actions">
               <button type="button" className="psl-link" data-shipsite-export="json" onClick={downloadJson}>
                 {strings.downloadJson}
@@ -537,10 +532,17 @@ export default function PslRatingTool({ strings, privacyHref }: Props) {
                 <a href={privacyHref}>{strings.privacyPolicyLink}</a>.
               </span>
             </div>
+            <details className="psl-json">
+              <summary>{strings.viewJson}</summary>
+              <pre data-tool-output="">{JSON.stringify({
+                  score: report.score,
+                  tier: report.tier,
+                  subScores: report.subScores,
+                  measurements: report.measurements,
+                })}</pre>
+            </details>
           </div>
-        ) : (
-          <p className="psl-idle-note">{strings.dropHint}</p>
-        )}
+        ) : null}
       </div>
     </section>
   );

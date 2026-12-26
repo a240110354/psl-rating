@@ -20,7 +20,7 @@ export const en = {
   fileLabel: "Your photo",
   choosePhoto: "Choose photo",
   rechoosePhoto: "Choose a different photo",
-  dragHere: "or drop it here",
+  dragHere: "Drop it here to rate it.",
   dropHint: "One clear, front-facing photo. JPG, PNG or WebP.",
   rateReady: "Rate my photo",
   rateNotReady: "Add a photo to rate",
@@ -28,6 +28,7 @@ export const en = {
   stageDetect: "Detecting the face and measuring proportions…",
 
   // Result card
+  viewJson: "View JSON data",
   scoreTitle: "Your PSL score",
   scoreOutOf: "out of 8",
   tierLabel: "Tier",
