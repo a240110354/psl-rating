@@ -21,10 +21,13 @@ export const en = {
   choosePhoto: "Choose photo",
   rechoosePhoto: "Choose a different photo",
   dragHere: "Drop it here to rate it.",
-  dropHint: "One clear, front-facing photo. JPG, PNG or WebP.",
+  dropHint: "One clear, front-facing photo. JPG, PNG or WebP. For scoring, we send face landmarks and image dimensions to our server, not your photo.",
   rateReady: "Rate my photo",
   rateNotReady: "Add a photo to rate",
   stageLoadModel: "Loading the face model (about 18 MB, first run only)…",
+  stageScore: "Calculating your score from face landmarks…",
+  errorUnavailable: "Scoring is temporarily unavailable. Please try again later.",
+  errorScore: "We couldn’t get a score. Check your connection and try again with a clear, front-facing photo.",
   stageDetect: "Detecting the face and measuring proportions…",
 
   // Result card

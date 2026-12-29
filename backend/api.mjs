@@ -1,3 +1,4 @@
+import { handleScore } from "./score.mjs";
 // The site's own API surface, mounted before the static asset fallback in
 // worker.mjs. Order inside handleShipsiteApi:
 //   1. platform auth kit      (lib/shipsite-auth.mjs — /api/auth/*, unified-status)
@@ -120,6 +121,7 @@ export async function handleShipsiteApi(request, env, ctx) {
     if (relayed) return relayed;
   } catch { /* Same for the relay. */ }
 
+  if (path === "/api/psl-face-rating" && request.method === "POST") return handleScore(request);
   if (path === "/api/report/generate" && request.method === "POST") return generateReport(request, env);
   if (path === "/api/pay/plan" && request.method === "GET") return planStatus(request, env);
   if (path === "/api/_site/contact" && request.method === "POST") return contactMessage(request, env);

@@ -1,17 +1,12 @@
 "use client";
 
 // The PSL rating tool: one photo in, a 0–8 score with tier, five dimension
-// sub-scores and the measurements behind them. The face detection and scoring
-// run in the visitor's browser (MediaPipe FaceLandmarker, 478 landmarks, CPU
-// delegate — no WebGPU needed). The Written Full Report is the one server-run
-// step: POST /api/report/generate sends a resized copy of the photo plus the
-// measured scores to this site's Worker, which meters it (one free each day,
-// no account) and returns the written report. Nothing here claims the photo
-// never leaves the device — /privacy/ carries that story.
+// sub-scores and measurements. MediaPipe runs locally. The Worker scores x/y
+// landmarks; only an optional written report sends a resized photo.
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { ChangeEvent, DragEvent } from "react";
-import { scoreFace, type Landmark, type PslReport } from "@/lib/psl-scoring";
+import { type Landmark, type PslReport } from "@/lib/psl-scoring";
 import type { UiStrings } from "@/lib/ui-strings";
 
 const WASM_BASE = "/mediapipe/wasm";
@@ -136,7 +131,27 @@ export default function PslRatingTool({ strings, privacyHref }: Props) {
           fail("no-face", strings.errorNoFace);
           return;
         }
-        setReport(scoreFace(landmarks, canvas.width, canvas.height));
+        setStage(strings.stageScore);
+        try {
+          const response = await fetch("/api/psl-face-rating", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            signal: AbortSignal.timeout(15000),
+            body: JSON.stringify({
+              width: canvas.width, height: canvas.height,
+              landmarks: landmarks.map(({ x, y }) => ({ x, y })),
+            }),
+          });
+          if (response.status === 503) return fail("unavailable", strings.errorUnavailable);
+          if (!response.ok) return fail("score", strings.errorScore);
+          const data = await response.json();
+          if (!Number.isFinite(data?.score) || !data.tier || !data.subScores || !data.measurements) {
+            return fail("score", strings.errorScore);
+          }
+          setReport(data);
+        } catch {
+          return fail("score", strings.errorScore);
+        }
         setPhase("scored");
         setStage("");
         setErrorCode(null);
@@ -409,7 +424,9 @@ export default function PslRatingTool({ strings, privacyHref }: Props) {
           <div className="psl-error" role="alert" data-tool-output="error">
             <strong>{strings.errorTryAnother}</strong>
             <span>
-              {errorCode === "no-face"
+              {errorCode === "unavailable" ? strings.errorUnavailable
+                : errorCode === "score" ? strings.errorScore
+                : errorCode === "no-face"
                 ? strings.errorNoFace
                 : errorCode === "unsupported"
                   ? strings.errorUnsupported

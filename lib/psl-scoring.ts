@@ -8,7 +8,7 @@
 // scale-overview: True Adam/Eve 7.75–8, Chad/Stacy 6.5–7.75, Chadlite 6–6.5,
 // HTN/HTB 5–6, MTN 3.5–5, LTN 2–3.5, below 2 very low).
 
-export type Landmark = { x: number; y: number; z: number };
+export type Landmark = { x: number; y: number; z?: number };
 
 export type PslSubScores = {
   symmetry: number;

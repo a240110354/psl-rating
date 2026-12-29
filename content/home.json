@@ -27,7 +27,7 @@
         },
         {
           "title": "2. Get your score",
-          "body": "The tool finds your face, maps its landmarks and measures symmetry, facial thirds, eye area, jaw and midface proportions — on the site's server, from the photo you send it. You get a PSL score out of 8, a tier name and a sub-score for each dimension."
+          "body": "Your browser maps face landmarks. Our server uses those coordinates and image dimensions to measure symmetry, facial thirds, eye area, jaw and midface proportions. You get a PSL score out of 8, a tier name and a sub-score for each dimension."
         },
         {
           "title": "3. Keep and compare",
@@ -183,7 +183,7 @@
     {
       "id": "get-started",
       "title": "Get your score",
-      "body": "The tool is right above. One photo, one score, and your first report of the day is free. The photo goes to the site's server for the scoring. Not sure about your photo? Run the sample first, then choose your own. The written Full Report is planned: [pricing](/pricing/) has what it adds."
+      "body": "The tool is right above. One photo, one score, and your first report of the day is free. Only face landmarks and image dimensions go to our server for scoring. The optional written report also sends the photo. Not sure about your photo? Run the sample first, then choose your own. The written Full Report is planned: [pricing](/pricing/) has what it adds."
     },
     {
       "id": "faq",
